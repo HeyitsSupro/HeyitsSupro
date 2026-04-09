@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey, I'm Supratik 👋
 
-<!--
-**HeyitsSupro/HeyitsSupro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second year undergrad at **Indian Statistical Institute, Kolkata** studying 
+Statistical Data Science.
 
-Here are some ideas to get you started:
+I like building things that sit at the intersection of math, code, and 
+real-world problems — optimization, machine learning, and quantitative finance 
+mostly.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring algorithmic trading strategies and building out my 
+project portfolio.
+
+## Skills
+`Python` `R` `C++` `LightGBM` `scikit-learn` `PuLP` `SQL`
+
+## Find me
+[LinkedIn](https://www.linkedin.com/in/supratikbiswas/) | [Codeforces](https://codeforces.com/profile/HeyitsSupro)
