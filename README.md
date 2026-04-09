@@ -4,11 +4,9 @@ Second year undergrad at **Indian Statistical Institute, Kolkata** studying
 Statistical Data Science.
 
 I like building things that sit at the intersection of math, code, and 
-real-world problems — optimization, machine learning, and quantitative finance 
-mostly.
+real-world problems — optimization, machine learning, quantitative finance and data science mostly.
 
-Currently exploring algorithmic trading strategies and building out my 
-project portfolio.
+Currently exploring new problem domains and building out my project portfolio.
 
 ## Skills
 `Python` `R` `C++` `LightGBM` `scikit-learn` `PuLP` `SQL`
