@@ -1,6 +1,6 @@
 # Hey, I'm Supratik 👋
 
-Second year undergrad at **Indian Statistical Institute, Kolkata** studying 
+Third year undergrad at **Indian Statistical Institute, Kolkata** studying 
 Statistical Data Science.
 
 I like building things that sit at the intersection of math, code, and 
